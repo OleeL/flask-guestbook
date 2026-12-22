@@ -2,7 +2,7 @@
 
 Submit a message and refresh the page. It should appear exactly once. Restart the server and the guestbook starts empty again.
 
-[Follow the lesson on olilegg.com](https://olilegg.com/learning/flask-guestbook) or run this finished version locally. Use Python 3.11 or newer. Download and extract the ZIP or clone this repository, then open a terminal in the folder containing requirements.txt.
+Use Python 3.11 or newer. Download and extract the ZIP or clone this repository, then open a terminal in the folder containing requirements.txt.
 
 ## Create a virtual environment
 
